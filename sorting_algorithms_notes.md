@@ -1,4 +1,4 @@
-# Sorting Algorithms Notes
+# Sorting Algorithms Notes - I
 
 ## What We Covered
 - Selection Sort
